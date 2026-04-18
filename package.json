@@ -1,0 +1,10 @@
+{
+  "name": "site-b-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "express": "^4.19.2",
+    "http-proxy-middleware": "^2.0.6"
+  }
+}
